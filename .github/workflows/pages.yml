@@ -32,7 +32,7 @@ jobs:
       - name: Fetch Book deployment refs
         run: git fetch --force origin main develop --tags
       - name: Setup pinned book toolchain
-        uses: jdx/mise-action@2d8d4cafcbd33be2ea37d2b6f5ad595363d1f1ca # v5.1.1
+        uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
         with:
           version: 2026.7.6
           install: true
@@ -43,7 +43,7 @@ jobs:
       - name: Build routed Book
         run: bash scripts/build-book-deployment.sh
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: target/book-deployment
 
