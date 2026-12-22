@@ -3,7 +3,9 @@
 all-features = true
 
 [advisories]
-ignore = []
+ignore = [
+    { id = "RUSTSEC-2026-0543", reason = "Chrono has an informational maintenance advisory, not a known vulnerability. Keep the existing date and time behavior until a migration is tested." },
+]
 
 [licenses]
 allow = [
@@ -28,6 +30,8 @@ skip = [
     { crate = "hashbrown@0.16.1", reason = "Transitive: older release still pulled alongside hashbrown 0.17." },
     { crate = "syn@2.0.119", reason = "Transitive proc-macro dependencies still require syn 2; updated clap, serde, and thiserror use syn 3." },
     { crate = "unicode-width@0.1.14", reason = "Transitive: older release still pulled alongside unicode-width 0.2." },
+    { crate = "windows-link@0.2.1", reason = "Required by Chrono, parking_lot_core, and windows-sys 0.61 alongside 0.101." },
+    { crate = "windows-sys@0.61.2", reason = "Used by Pinto's Windows file identity code and transitive crates alongside fs4's 0.101." },
 ]
 
 [sources]

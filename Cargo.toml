@@ -1,8 +1,8 @@
 [package]
 name = "pinto-cli"
-version = "0.4.4"
+version = "0.5.0"
 edition = "2024"
-rust-version = "1.89"
+rust-version = "1.95"
 description = "A lightweight, local-first, Git-friendly Scrum backlog and Kanban board for the CLI and TUI"
 license = "MIT"
 readme = "README.md"
@@ -43,12 +43,10 @@ ratatui = "0.30.2"
 tempfile = "3.27.0"
 rustyline = "19.0.0"
 # Optional SQLite backend. `bundled` compiles SQLite from source, avoiding a
-# system-library dependency; it remains outside the default build. Keep the
-# 0.39 series while Rust 1.89 is the MSRV: 0.40 pulls a build script that uses
-# the unstable `cfg_select` macro.
+# system-library dependency; it remains outside the default build.
 rusqlite = { version = "0.41.1", features = ["bundled"], optional = true }
 serde = { version = "1.0.228", features = ["derive"] }
-serde_json = "1.0.145"
+serde_json = "1.0.157"
 # Small crate used only to obtain terminal width (Unix reuses transitive rustix).
 # Querying terminal width is OS-specific and cannot be done with std alone.
 terminal_size = "0.4.4"

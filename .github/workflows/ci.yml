@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   msrv:
-    name: MSRV (Rust 1.89.0)
+    name: MSRV (Rust 1.95.0)
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -30,7 +30,7 @@ jobs:
       - name: Setup MSRV
         uses: actions-rust-lang/setup-rust-toolchain@3f76200202540b8520e0c156f4476e06c333d410 # v2.0.2
         with:
-          toolchain: 1.89.0
+          toolchain: 1.95.0
           cache: false
       - name: Cache Cargo dependencies and build artifacts
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -42,9 +42,9 @@ jobs:
             ~/.cargo/git/db/
             ~/.cargo/git/checkouts/
             target/
-          key: ${{ runner.os }}-${{ runner.arch }}-${{ github.job }}-rust-1.89.0-cargo-${{ hashFiles('**/Cargo.lock') }}
+          key: ${{ runner.os }}-${{ runner.arch }}-${{ github.job }}-rust-1.95.0-cargo-${{ hashFiles('**/Cargo.lock') }}
           restore-keys: |
-            ${{ runner.os }}-${{ runner.arch }}-${{ github.job }}-rust-1.89.0-cargo-
+            ${{ runner.os }}-${{ runner.arch }}-${{ github.job }}-rust-1.95.0-cargo-
       - name: Build default features with MSRV
         run: cargo build --locked
       - name: Test default features with MSRV

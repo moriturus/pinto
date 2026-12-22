@@ -2,16 +2,16 @@
 
 ## Using a released package
 
-Install the latest published 0.4.4 binary with Cargo:
+Install the latest published 0.5.0 binary with Cargo:
 
 ```bash
-cargo install pinto-cli --version 0.4.4
+cargo install pinto-cli --version 0.5.0
 pinto --version
 ```
 
 The crates.io package is named `pinto-cli`; it installs the `pinto` binary.
 
-Rust 1.89 or newer is required to build the current project. If a release is
+Rust 1.95 or newer is required to build the current project. If a release is
 not yet available on crates.io, install from a checkout instead.
 
 ## Installing from source
