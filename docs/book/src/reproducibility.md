@@ -8,12 +8,12 @@ with `cargo update`, followed by review of the lockfile diff.
 ## Toolchain roles
 
 Development and release commands use Rust 1.97.0, pinned in `mise.toml`.
-`Cargo.toml` continues to declare Rust 1.89 as the minimum supported version.
+`Cargo.toml` declares Rust 1.95 as the minimum supported version.
 CI keeps the responsibilities separate:
 
 | Job | Workflow | Toolchain | Scope |
 | --- | --- | --- | --- |
-| `msrv` | `ci.yml` | Rust 1.89.0 | Default and all-feature build/test compatibility |
+| `msrv` | `ci.yml` | Rust 1.95.0 | Default and all-feature build/test compatibility |
 | `check` | `ci.yml` | Pinned Rust 1.97.0 | Full `mise run check` quality gate on each primary OS |
 | `current-stable` | `ci.yml` | Latest stable channel | Forward-compatibility test suite with all features |
 | `release` | `release.yml` | Pinned Rust 1.97.0 | Release build, package, source-install, and GitHub Release creation |

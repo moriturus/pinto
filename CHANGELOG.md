@@ -7,6 +7,21 @@ and releases use [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-22
+
+### Changed
+
+- Building or installing from source now requires Rust 1.95 or newer.
+
+### Security
+
+- Updated JSON parsing and bundled SQLite dependencies to address known
+  vulnerabilities.
+
+### Maintenance
+
+- Updated Rust dependencies and GitHub Actions.
+
 ## [0.4.4] - 2026-09-11
 
 This patch release improves Sprint schedule editing without changing the
